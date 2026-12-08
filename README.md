@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36034137/README.md)
 # 🧺 Ating Laundry
 
 Aplikasi web pemesanan dan pengelolaan laundry untuk outlet di Balikpapan. Ditulis dengan **PHP 8 murni (tanpa framework)** dan **MySQL/MariaDB**.
